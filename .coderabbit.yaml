@@ -1,0 +1,22 @@
+language: en-US
+reviews:
+  profile: chill
+  request_changes_workflow: false
+  high_level_summary: true
+  poem: false
+  review_status: true
+  collapse_walkthrough: false
+  path_instructions:
+    - path: "api/**"
+      instructions: "Preserve Velocity API compatibility. Avoid breaking public interfaces unless explicitly required and documented."
+    - path: "proxy/**"
+      instructions: "Prioritize low allocation overhead, bounded resource usage, safe concurrency, and non-blocking event-loop behavior."
+    - path: "**/*Test*"
+      instructions: "Check that tests cover edge cases, concurrency, and failure paths where relevant."
+  auto_review:
+    enabled: true
+    drafts: false
+    base_branches:
+      - "dev/4.0.0"
+chat:
+  auto_reply: true

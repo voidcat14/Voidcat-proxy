@@ -49,7 +49,7 @@ jobs:
           printf 'Found release artifact: %s\n' "${jars[@]}"
 
       - name: Upload JAR artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: voidcatproxy-${{ github.ref_name }}
           path: proxy/build/libs/*-all.jar

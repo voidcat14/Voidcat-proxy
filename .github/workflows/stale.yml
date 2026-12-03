@@ -1,0 +1,28 @@
+name: Stale Issues and Pull Requests
+
+on:
+  schedule:
+    - cron: "23 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  issues: write
+  pull-requests: write
+
+jobs:
+  stale:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/stale@v9
+        with:
+          days-before-stale: 60
+          days-before-close: 14
+          stale-issue-label: "stale"
+          stale-pr-label: "stale"
+          exempt-issue-labels: "pinned,security,help wanted"
+          exempt-pr-labels: "pinned,security"
+          stale-issue-message: "This issue has had no activity for 60 days. It will close in 14 days if there is no further activity."
+          stale-pr-message: "This pull request has had no activity for 60 days. It will close in 14 days if there is no further activity."
+          close-issue-message: "Closed due to inactivity. Comment if this still needs attention."
+          close-pr-message: "Closed due to inactivity. Reopen it if it is still needed."
+          delete-branch: false

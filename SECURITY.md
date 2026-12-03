@@ -1,15 +1,26 @@
 # Security Policy
 
-## Supported Versions
+## Supported versions
 
-We generally only fully support the latest version, the same applies to exploits such as proxy crashes. In the
-transition period during larger Velocity updates, we may still backport important fixes to the last minor or major
-release.
+Security fixes are developed against the latest supported VoidcatProxy release. The active development branch is:
 
-## Reporting a Vulnerability
+- `dev/4.0.0`
 
-For any issues that are NOT proxy/server/client crashes, security vulnerabilities, or otherwise serious exploits,
-please open an issue through the [Issues tab](https://github.com/PaperMC/Velocity/issues).
-For exploits, please [join our Discord](https://discord.gg/papermc) and see the
-[#papermc-exploit-report channel](https://discord.com/channels/289587909051416579/1208749386348101682)
-for further instructions.
+Older builds may not receive security fixes. Update to the latest supported release where possible.
+
+## Reporting a vulnerability
+
+Please do not publish exploitable vulnerability details in a public issue.
+
+Use GitHub's **Report a vulnerability** option in this repository's Security tab to submit a private report, if available. Include:
+
+- The affected VoidcatProxy version or commit.
+- A concise description of the security impact.
+- Safe reproduction steps and relevant logs.
+- Any mitigation you have identified.
+
+Do not include passwords, forwarding secrets, access tokens, or private player data. Please allow maintainers time to investigate and prepare a fix before public disclosure.
+
+## Scope
+
+Reports involving proxy connections, protocol handling, authentication or forwarding, configuration parsing, bundled dependencies, and proxy resource exhaustion are relevant.

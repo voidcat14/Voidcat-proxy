@@ -1,0 +1,23 @@
+queue_rules:
+  - name: default
+    queue_conditions:
+      - base=dev/4.0.0
+      - label=merge-queue
+      - check-success=Gradle CI
+    merge_conditions:
+      - base=dev/4.0.0
+      - label=merge-queue
+      - check-success=Gradle CI
+
+pull_request_rules:
+  - name: Add merge queue label when requested
+    conditions:
+      - base=dev/4.0.0
+      - label=ready-to-queue
+      - -label=merge-queue
+    actions:
+      label:
+        add:
+          - merge-queue
+        remove:
+          - ready-to-queue

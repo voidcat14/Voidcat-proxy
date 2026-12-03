@@ -1,0 +1,42 @@
+name: Bug report
+description: Report a reproducible VoidcatProxy problem
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Remove private information, IP addresses, tokens, and forwarding secrets from logs before posting."
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the problem and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Include clear steps and relevant configuration with secrets removed.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: VoidcatProxy version / commit
+    validations:
+      required: true
+  - type: input
+    id: java
+    attributes:
+      label: Java version
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs
+      description: Redact tokens, IPs, player data, and forwarding secrets.
+      render: text
+    validations:
+      required: false

@@ -1,0 +1,19 @@
+version: 2
+updates:
+  # Track libraries managed by Gradle's dependency declarations and version catalogs.
+  - package-ecosystem: "gradle"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+    groups:
+      gradle-dependencies:
+        patterns:
+          - "*"
+
+  # Keep GitHub Actions pinned to current compatible releases.
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5

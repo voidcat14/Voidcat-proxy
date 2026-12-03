@@ -2,31 +2,37 @@
 
 [![Build Status](https://img.shields.io/github/actions/workflow/status/voidcat14/Voidcat-proxy/gradle.yml)](https://github.com/voidcat14/Voidcat-proxy/actions)
 
-A lightly customized Minecraft proxy fork based on [PaperMC Velocity](https://github.com/PaperMC/Velocity).
+**VoidcatProxy** is a customized Minecraft proxy built for the **Voidcat Minecraft server network**.
 
-VoidcatProxy keeps Velocity's existing networking architecture, plugin API, and backend compatibility. The goal is to provide a stable proxy for the Voidcat network without unnecessary changes to upstream behavior.
+It is based on Velocity and is being adapted to fit the needs of the Voidcat server: reliable player connections, support for multiple backend servers, and room for network-specific features. The aim is to keep it lightweight, maintainable, and compatible with the existing Velocity ecosystem wherever practical.
 
-## Project goals
+## What this project is
 
-- Preserve compatibility with existing Velocity plugins and configurations wherever possible.
-- Keep upstream performance, connection handling, and protocol behavior.
-- Add Voidcat-specific features in small, isolated changes.
-- Keep builds reproducible through the Gradle wrapper and GitHub Actions.
+- A custom proxy for the Voidcat Minecraft server.
+- A modified fork of the Velocity project, not a separate proxy written from scratch.
+- Designed to keep resource use low and avoid unnecessary dependencies.
+- Developed with existing Velocity plugins and backend server setups in mind.
 
-## Building
+Voidcat-specific features are added to this fork as development progresses. Features that are still being developed should not be considered available until they are implemented and released.
 
-VoidcatProxy uses Gradle. Build the project with:
+## Build
+
+Requirements: Java 25.
+
+Build with the Gradle wrapper:
 
 ```bash
 ./gradlew build
 ```
 
-The proxy JAR is produced under `proxy/build/libs/`.
+The proxy JAR is produced in `proxy/build/libs/`.
 
-## Running
+## Run
 
-Run the generated `-all` JAR. On first launch, it creates the standard Velocity configuration file. Configure your listeners, backend servers, and forwarding secret before connecting players.
+Start the generated `-all` JAR. On first launch, the proxy creates its configuration file. Set up the listener, backend servers, and forwarding secret before allowing players to connect.
 
-## Upstream and license
+## Upstream, credits, and license
 
-VoidcatProxy is based on [PaperMC/Velocity](https://github.com/PaperMC/Velocity). The upstream project and this fork are licensed under **GPL-3.0**. Changes in this fork are intended to remain small and maintainable, and upstream copyright and license notices are preserved.
+VoidcatProxy is a modified fork of [Velocity](https://github.com/PaperMC/Velocity), maintained by the PaperMC project. The original project is credited here, and its copyright and license notices are retained.
+
+This fork is distributed under the **GNU General Public License v3.0 (GPL-3.0)**. See [LICENSE](LICENSE) for the full license.

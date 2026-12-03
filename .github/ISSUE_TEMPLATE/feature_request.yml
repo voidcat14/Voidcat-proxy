@@ -1,0 +1,26 @@
+name: Feature request
+description: Suggest a feature for VoidcatProxy
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem should this solve?
+      description: Explain the use case.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Describe how you expect it to work.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Compatibility and resource impact
+      description: Mention any expected effect on Velocity plugins, memory, CPU, or backend servers.
+    validations:
+      required: false

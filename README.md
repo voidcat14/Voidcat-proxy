@@ -1,44 +1,32 @@
-# Velocity
+# VoidcatProxy
 
-[![Build Status](https://img.shields.io/github/actions/workflow/status/PaperMC/Velocity/gradle.yml)](https://papermc.io/downloads/velocity)
-[![Join our Discord](https://img.shields.io/discord/289587909051416579.svg?logo=discord&label=)](https://discord.gg/papermc)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/voidcat14/Voidcat-proxy/gradle.yml)](https://github.com/voidcat14/Voidcat-proxy/actions)
 
-A Minecraft server proxy with unparalleled server support, scalability,
-and flexibility.
+A lightly customized Minecraft proxy fork based on [PaperMC Velocity](https://github.com/PaperMC/Velocity).
 
-Velocity is licensed under the GPLv3 license.
+VoidcatProxy keeps Velocity's existing networking architecture, plugin API, and backend compatibility. The goal is to provide a stable proxy for the Voidcat network without unnecessary changes to upstream behavior.
 
-## Goals
+## Project goals
 
-* A codebase that is easy to dive into and consistently follows best practices
-  for Java projects as much as reasonably possible.
-* High performance: handle thousands of players on one proxy.
-* A new, refreshing API built from the ground up to be flexible and powerful
-  whilst avoiding design mistakes and suboptimal designs from other proxies.
-* First-class support for Paper, Sponge, Fabric and Forge. (Other implementations
-  may work, but we make every endeavor to support these server implementations
-  specifically.)
-  
+- Preserve compatibility with existing Velocity plugins and configurations wherever possible.
+- Keep upstream performance, connection handling, and protocol behavior.
+- Add Voidcat-specific features in small, isolated changes.
+- Keep builds reproducible through the Gradle wrapper and GitHub Actions.
+
 ## Building
 
-Velocity is built with [Gradle](https://gradle.org). We recommend using the
-wrapper script (`./gradlew`) as our CI builds using it.
+VoidcatProxy uses Gradle. Build the project with:
 
-It is sufficient to run `./gradlew build` to run the full build cycle.
+```bash
+./gradlew build
+```
+
+The proxy JAR is produced under `proxy/build/libs/`.
 
 ## Running
 
-Once you've built Velocity, you can copy and run the `-all` JAR from
-`proxy/build/libs`. Velocity will generate a default configuration file
-and you can configure it from there.
+Run the generated `-all` JAR. On first launch, it creates the standard Velocity configuration file. Configure your listeners, backend servers, and forwarding secret before connecting players.
 
-Alternatively, you can get the proxy JAR from the [downloads](https://papermc.io/downloads/velocity)
-page.
+## Upstream and license
 
-# Localisation
-
-Translations are handled using [Crowdin](https://papermc-io.crowdin.com/velocity).
-If you want to translate a language not available on Crowdin,
-you might want to ask in the [Discord](https://discord.gg/papermc) about it.
-
-[![CI powered by namespace badge](https://papermc.io/assets/misc/namespace-oss-badge.svg?project=velocity)](https://namespace.so/github-actions/?utm_source=oss&utm_campaign=papermc)
+VoidcatProxy is based on [PaperMC/Velocity](https://github.com/PaperMC/Velocity). The upstream project and this fork are licensed under **GPL-3.0**. Changes in this fork are intended to remain small and maintainable, and upstream copyright and license notices are preserved.

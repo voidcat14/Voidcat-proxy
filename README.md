@@ -1,6 +1,14 @@
 # VoidcatProxy
 
-[![Build Status](https://img.shields.io/github/actions/workflow/status/voidcat14/Voidcat-proxy/gradle.yml)](https://github.com/voidcat14/Voidcat-proxy/actions)
+## A note about AI assistance and kindness
+
+Some or much of the code in this project was created with AI assistance. I am still learning programming and do not know every language or tool used here yet. Using AI is part of how I am learning and building these projects.
+
+Please be respectful. Do not mock, harass, or send hate because I use AI or because I am still learning. Helpful feedback, bug reports, code reviews, and respectful contributions are welcome. I appreciate people helping me improve.
+
+AI-generated code can contain mistakes, so it should be reviewed and tested. I am learning from the process and improving the project as I go.
+
+ [![Build Status](https://img.shields.io/github/actions/workflow/status/voidcat14/Voidcat-proxy/gradle.yml)](https://github.com/voidcat14/Voidcat-proxy/actions)
 
 **VoidcatProxy** is a customized Minecraft proxy built for the **Voidcat Minecraft server network**.
 

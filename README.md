@@ -6,7 +6,7 @@ Some or much of the code in this project was created with AI assistance. I am st
 
 Please be respectful. Do not mock, harass, or send hate because I use AI or because I am still learning. Helpful feedback, bug reports, code reviews, and respectful contributions are welcome. I appreciate people helping me improve.
 
-AI-generated code can contain mistakes, so it should be reviewed and tested. I am learning from the process and improving the project as I go.
+AI-assisted code is reviewed and tested as part of development. I check changes and run available builds or tests where possible. Testing is ongoing and may not cover every feature, device, or platform, so please check the project’s build status and report anything that needs attention. I am learning from the process and improving the project as I go.
 
  [![Build Status](https://img.shields.io/github/actions/workflow/status/voidcat14/Voidcat-proxy/gradle.yml)](https://github.com/voidcat14/Voidcat-proxy/actions)
 
